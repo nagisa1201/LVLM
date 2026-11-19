@@ -21,7 +21,7 @@ RUN pip install --no-cache-dir --upgrade pip \
         "numpy<2" \
         torch==2.9.1 \
 	torchvision \
-        transformers \
+        transformers==4.48.3 \
         accelerate \
         bitsandbytes \
         pillow \
