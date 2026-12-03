@@ -216,6 +216,9 @@ class Planner(Node):
         self.output_pub.publish(self.current_path_msg)
     
     def update_global_plan(self):
+        # Never plan before the experiment's task has arrived on /input_prompt.
+        if not self._target_objects:
+            return
         if self.waypoint_locked:
             return 
         
